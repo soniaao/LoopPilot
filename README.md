@@ -14,7 +14,7 @@ Take a photo → get **one short tip** → retake → **see your score improve**
 6. **AI "coaches" (qwen-plus):** one tip ≤ 25 Chinese characters / 15 English words, Chinese or English.
 7. **Loop:** retake with the camera in one tap → before/after film strip → save photo → 3-question survey.
 
-Full architecture, scoring rules and prompts: [`docs/LoopPilot_how_it_works.pdf`](docs/LoopPilot_how_it_works.pdf)
+Full architecture, scoring rules and prompts: [LoopPilot_how_it_works.pdf](LoopPilot_how_it_works.pdf)
 
 ## Privacy / 隐私
 Photos are deleted right after analysis unless the user opts in. No names are stored. The AI is told never to comment on identity, skin colour, body, age or looks.
