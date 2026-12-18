@@ -1,6 +1,7 @@
 # LoopPilot — AI Photography Coach That Reads Your Camera
 **LoopPilot · 读懂你相机的 AI 摄影教练**  
 OPC 3.0 Season 2 · Student team, School of Astronautics, Northwestern Polytechnical University (NWPU)
+**▶ Live demo:** http://101.201.122.253, open on a phone, works in China without VPN
 
 Take a photo → get **one short tip** → retake → **see your score improve**.  
 拍一张 → 得到**一条简短建议** → 按建议重拍 → **看到分数进步**。
